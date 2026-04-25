@@ -1,0 +1,6 @@
+createElement => create any new new element in Javascript
+
+position:
+append 
+prepend
+insertBefore
